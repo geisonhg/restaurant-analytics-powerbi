@@ -79,9 +79,12 @@ I added Sales per Hour as an efficiency metric to make staff comparisons more me
 
 
 #### **Dashboard Pages**
+    
+   ### Overview
+![Overview](dashboard/overview.png)
 
-![alt text](image-1.png)
-![alt text](image.png)
+### Staff Performance
+![Staff Performance](dashboard/staff_performance.png)                                              
 
 **Overview**
 
