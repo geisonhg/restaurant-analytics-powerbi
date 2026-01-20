@@ -1,0 +1,9 @@
+StaffID,Name,Role,StartDate,HourlyRate
+1,Geison,Waiter,2024-01-10,"14,5"
+2,Daniel,Waiter,2024-02-15,14
+3,Ana,Waiter,2023-11-01,15
+4,Patrick,Bartender,2023-12-20,16
+5,Laura,Waiter,2024-03-01,14
+6,Sofia,Waiter,2023-09-12,"15,5"
+7,Marco,Bartender,2024-01-25,"16,5"
+8,Hannah,Waiter,2023-10-05,15
